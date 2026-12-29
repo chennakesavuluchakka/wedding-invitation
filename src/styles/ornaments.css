@@ -52,3 +52,14 @@
 .hero{height:auto;min-height:max(760px,86vh)}
 .hero .thoranam{top:0}
 @media (prefers-reduced-motion:reduce){.petals{display:none}}
+
+/* flowers across the whole screen */
+.page-floral{position:fixed;inset:0;z-index:19;overflow:hidden;pointer-events:none}
+.page-floral .petals span{opacity:.6}
+.bloom{width:110px;bottom:-45px;opacity:.85;animation:spin 24s linear infinite}
+.bloom--left{left:-45px}.bloom--right{right:-45px;animation-direction:reverse}
+.section-heading::before{content:"✿";display:block;font-size:28px;color:#d9607a;animation:sway 3s ease-in-out infinite alternate}
+@keyframes spin{to{rotate:360deg}}
+@keyframes sway{from{rotate:-25deg;scale:.9}to{rotate:25deg;scale:1.15}}
+@media (max-width:600px){.page-floral .petals span:nth-child(2n){display:none}.bloom{width:80px;bottom:-35px}.bloom--left{left:-35px}.bloom--right{right:-35px}}
+@media (prefers-reduced-motion:reduce){.page-floral .petals{display:none}.bloom,.section-heading::before{animation:none}}

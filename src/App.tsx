@@ -28,6 +28,13 @@ export default function App() {
 
   return (
     <main>
+      {opened && (
+        <div className="page-floral" aria-hidden="true">
+          <Petals />
+          <Flower className="bloom bloom--left" />
+          <Flower className="bloom bloom--right" />
+        </div>
+      )}
       {!opened && (
         <Envelope bride={wedding.couple.bride} groom={wedding.couple.groom} date={wedding.wedding.displayDate} onOpened={handleOpened} />
       )}
@@ -72,7 +79,6 @@ export default function App() {
       </section>
 
       <section className="invitation section-pad" id="invitation">
-        <Petals />
         <div className="invitation__frame" data-reveal>
           <Flower className="flower--tl" />
           <Flower className="flower--tr" />
