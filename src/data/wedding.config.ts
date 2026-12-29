@@ -11,24 +11,24 @@ export type WeddingEvent = {
 };
 
 export const weddingConfig = {
-  slug: "ananya-weds-arjun",
+  slug: "chandu-weds-teju",
   couple: {
-    bride: "Ananya",
-    groom: "Arjun",
+    bride: "Chennakesavulu",
+    groom: "Tejaswini",
     tagline: "Two hearts, one beautiful journey",
     introduction:
       "With the love and blessings of our families, we invite you to be part of the beginning of our forever.",
   },
   family: {
-    bride: "Daughter of Mr. & Mrs. Sharma",
-    groom: "Son of Mr. & Mrs. Rao",
+    bride: "Daughter of Mr. Ramanjaneyalu & Mrs. Latha",
+    groom: "Son of Mr. Jayaramulu & Mrs. Lakshmi devi",
     invitation:
-      "Together with our families, we joyfully invite you to bless the union of Ananya and Arjun and celebrate the moments that bring us together.",
+      "Together with our families, we joyfully invite you to bless the union of Chennakesavulu and Tejaswini and celebrate the moments that bring us together.",
   },
   wedding: {
-    date: "2027-02-14T10:30:00+05:30",
-    displayDate: "14 February 2027",
-    displayTime: "10:30 in the morning",
+    date: "2027-02-13T01:52:00+05:30",
+    displayDate: "13 February 2027",
+    displayTime: "01:52 in the early morning",
     venue: "The Grand Celebration Hall",
     address: "Hyderabad, Telangana, India",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Hyderabad",
