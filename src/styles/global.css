@@ -43,7 +43,7 @@ main { overflow: hidden; }
 .eyebrow { display: block; color: var(--gold); text-transform: uppercase; letter-spacing: .2em; font-size: 10px; font-weight: 700; }
 .eyebrow--light { color: #e4c98e; }
 .hero__intro { font-family: var(--serif); font-size: 25px; margin: 35px 0 10px; }
-.hero h1, .intro-card h1 { font: 500 clamp(60px, 10vw, 118px)/.88 var(--serif); letter-spacing: -.045em; margin: 0; }
+.hero h1, .intro-card h1 { font: 500 60px/.88 var(--serif); letter-spacing: -.045em; margin: 0; }
 .hero h1 .ampersand { display: block; font-size: .45em; color: #e1c487; line-height: 1.25; font-style: italic; }
 .hero__tagline { font-family: var(--serif); font-style: italic; font-size: 22px; color: #f0dfc1; margin: 28px 0; }
 .hero__date { display: flex; align-items: center; justify-content: center; gap: 16px; color: #f5e8d2; letter-spacing: .15em; font-size: 11px; text-transform: uppercase; }
@@ -151,9 +151,9 @@ main { overflow: hidden; }
   .gallery-grid img:first-child { grid-column: span 2; height: 300px; }
 }
 @media (max-width: 480px) {
-  .brand { font-size: 17px; }
+  .brand { font-size: 16px; }
   .brand__monogram { width: 34px; height: 34px; }
-  .hero h1 { font-size: 65px; }
+  .hero h1 { font-size: 50px; }
   .hero__intro { font-size: 20px; }
   .hero__tagline { font-size: 18px; }
   .hero__corner--left { left: 12px; }
