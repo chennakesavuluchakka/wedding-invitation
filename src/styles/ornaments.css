@@ -63,3 +63,14 @@
 @keyframes sway{from{rotate:-25deg;scale:.9}to{rotate:25deg;scale:1.15}}
 @media (max-width:600px){.page-floral .petals span:nth-child(2n){display:none}.bloom{width:80px;bottom:-35px}.bloom--left{left:-35px}.bloom--right{right:-35px}}
 @media (prefers-reduced-motion:reduce){.page-floral .petals{display:none}.bloom,.section-heading::before{animation:none}}
+
+.event-tabs{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:45px}
+.event-tabs button{padding:10px 20px;border:1px solid var(--gold);border-radius:30px;background:transparent;color:var(--maroon);font-size:12px}
+.event-tabs button[aria-pressed="true"]{background:var(--maroon);color:#fff}
+.event-phase+.event-phase{margin-top:60px}
+.event-phase__title{text-align:center;font:italic 500 30px var(--serif);color:var(--maroon);margin:0 0 24px}
+.event-grid{display:flex;flex-wrap:wrap;justify-content:center}
+.event-grid .event-card{width:min(100%,370px)}
+.event-card__side{display:inline-block;padding:4px 12px;margin-bottom:12px;border-radius:20px;font-size:10px;background:#e9d7a8;color:#5a3b0c}
+.event-card--bride .event-card__side{background:#f4d3da;color:#7a1f36}
+.event-card--groom .event-card__side{background:#d3e4d8;color:#1f4a33}

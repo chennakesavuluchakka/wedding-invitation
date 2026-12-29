@@ -1,11 +1,12 @@
 import { useCallback, useRef, useState } from "react";
-import { ArrowDown, CalendarDays, MapPin, Menu, MessageCircle, Music2, VolumeX, X } from "lucide-react";
+import { ArrowDown, MapPin, Menu, MessageCircle, Music2, VolumeX, X } from "lucide-react";
 import { weddingConfig as wedding } from "./data/wedding.config";
 import Countdown from "./components/Countdown";
 import SectionHeading from "./components/SectionHeading";
 import Envelope from "./components/Envelope";
-import { EventArt, Gopuram, Kolam, Lamp, Thoranam } from "./components/Ornaments";
+import { Gopuram, Kolam, Lamp, Thoranam } from "./components/Ornaments";
 import { Flower, Petals, Vinayaka } from "./components/Floral";
+import Events from "./components/Events";
 import { useReveal } from "./hooks/useReveal";
 import "./styles/ornaments.css";
 
@@ -121,24 +122,7 @@ export default function App() {
         <p className="countdown-note">We cannot wait to celebrate with you.</p>
       </section>
 
-      <section className="events section-pad" id="events">
-        <SectionHeading eyebrow="Save the celebrations" title="Wedding festivities" text="Every gathering is a new memory. We would be delighted to have you with us." />
-        <div className="event-grid">
-          {wedding.events.map((event, index) => (
-            <article className="event-card" key={event.name} data-reveal>
-              <div className="event-card__number">0{index + 1}</div>
-              <EventArt name={event.name} />
-              <span className="eyebrow">{event.subtitle}</span>
-              <h3>{event.name}</h3>
-              <p className="event-card__description">{event.description}</p>
-              <div className="event-detail"><CalendarDays size={16} /><span>{event.date} · {event.time}</span></div>
-              <div className="event-detail"><MapPin size={16} /><span>{event.venue}</span></div>
-              {event.dressCode && <p className="dress-code">Attire: {event.dressCode}</p>}
-              <a className="text-link" href={event.mapUrl} target="_blank" rel="noreferrer">View location ↗</a>
-            </article>
-          ))}
-        </div>
-      </section>
+      <Events />
 
       <section className="venue section-pad" id="venue">
         <div className="venue__content" data-reveal>
