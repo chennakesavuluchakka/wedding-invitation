@@ -32,3 +32,23 @@
 [data-reveal="hidden"]{opacity:0;translate:0 32px}
 [data-reveal="shown"]{transition:opacity .8s ease,translate .8s ease}
 @media (prefers-reduced-motion:reduce){[data-reveal]{opacity:1!important;translate:none!important;transition:none!important}.flame{animation:none}}
+
+.vinayaka{display:block;width:150px;margin:12px auto 20px;color:#a57420}
+.envelope__card .vinayaka{width:clamp(56px,18vw,84px);margin:0}
+.envelope-screen{overflow:hidden}
+.envelope-screen>p,.envelope{position:relative;z-index:1}
+
+.petals{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.petals span{position:absolute;top:-4%;width:11px;height:16px;border-radius:80% 0 80% 0;opacity:.8;animation:petal linear infinite}
+@keyframes petal{to{top:104%;translate:60px 0;rotate:540deg}}
+
+.invitation{position:relative}
+.invitation__frame{z-index:1}
+.flower{position:absolute;width:56px}
+.flower--tl{top:-28px;left:-28px}.flower--tr{top:-28px;right:-28px}
+.flower--bl{bottom:-28px;left:-28px}.flower--br{bottom:-28px;right:-28px}
+
+/* fit the hero under your sticky header */
+.hero{height:auto;min-height:max(760px,86vh)}
+.hero .thoranam{top:0}
+@media (prefers-reduced-motion:reduce){.petals{display:none}}

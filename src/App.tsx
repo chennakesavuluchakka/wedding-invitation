@@ -5,6 +5,7 @@ import Countdown from "./components/Countdown";
 import SectionHeading from "./components/SectionHeading";
 import Envelope from "./components/Envelope";
 import { EventArt, Gopuram, Kolam, Lamp, Thoranam } from "./components/Ornaments";
+import { Flower, Petals, Vinayaka } from "./components/Floral";
 import { useReveal } from "./hooks/useReveal";
 import "./styles/ornaments.css";
 
@@ -71,9 +72,14 @@ export default function App() {
       </section>
 
       <section className="invitation section-pad" id="invitation">
+        <Petals />
         <div className="invitation__frame" data-reveal>
+          <Flower className="flower--tl" />
+          <Flower className="flower--tr" />
+          <Flower className="flower--bl" />
+          <Flower className="flower--br" />
           <span className="eyebrow">A joyful beginning</span>
-          <Kolam />
+          <Vinayaka />
           <SectionHeading eyebrow="With love and blessings" title="You are warmly invited" />
           <p className="invitation__copy">{wedding.family.invitation}</p>
           <div className="family-names">

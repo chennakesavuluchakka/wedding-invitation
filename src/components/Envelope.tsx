@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Kolam } from "./Ornaments";
+import { Petals, Vinayaka } from "./Floral";
 
 type Props = { bride: string; groom: string; date: string; onOpened: () => void };
 
@@ -15,11 +15,12 @@ export default function Envelope({ bride, groom, date, onOpened }: Props) {
 
   return (
     <div className={`envelope-screen ${opening ? "is-opening" : ""}`}>
+      <Petals />
       <p>Together with our families</p>
       <button className="envelope" onClick={() => setOpening(true)} aria-label="Open invitation">
         <span className="envelope__back" />
         <span className="envelope__card">
-          <Kolam />
+          <Vinayaka />
           <strong>{bride} & {groom}</strong>
           <small>{date}</small>
         </span>
