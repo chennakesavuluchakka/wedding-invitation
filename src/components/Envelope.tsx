@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
 import { Petals, Vinayaka } from "./Floral";
 
-type Props = { bride: string; groom: string; date: string; onOpened: () => void };
+type Props = { bride: string; groom: string; date: string; onStart: () => void; onOpened: () => void };
 
-export default function Envelope({ bride, groom, date, onOpened }: Props) {
+export default function Envelope({ bride, groom, date, onStart, onOpened }: Props) {
   const [opening, setOpening] = useState(false);
 
   useEffect(() => {
@@ -17,7 +17,7 @@ export default function Envelope({ bride, groom, date, onOpened }: Props) {
     <div className={`envelope-screen ${opening ? "is-opening" : ""}`}>
       <Petals />
       <p>Together with our families</p>
-      <button className="envelope" onClick={() => setOpening(true)} aria-label="Open invitation">
+      <button className="envelope" onClick={() => { onStart(); setOpening(true); }} aria-label="Open invitation">
         <span className="envelope__back" />
         <span className="envelope__card">
           <Vinayaka />

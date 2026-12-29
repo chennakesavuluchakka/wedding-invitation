@@ -1,4 +1,4 @@
-import { useCallback, useState } from "react";
+import { useCallback, useRef, useState } from "react";
 import { ArrowDown, CalendarDays, MapPin, Menu, MessageCircle, Music2, VolumeX, X } from "lucide-react";
 import { weddingConfig as wedding } from "./data/wedding.config";
 import Countdown from "./components/Countdown";
@@ -13,6 +13,11 @@ export default function App() {
   const [opened, setOpened] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [musicOn, setMusicOn] = useState(false);
+  const audioRef = useRef<HTMLAudioElement>(null);
+  const playMusic = () => {
+    audioRef.current?.play().catch(() => setMusicOn(false));
+  };
+  const toggleMusic = () => (musicOn ? audioRef.current?.pause() : playMusic());
   const handleOpened = useCallback(() => setOpened(true), []);
   useReveal(opened);
 
@@ -28,6 +33,7 @@ export default function App() {
 
   return (
     <main>
+      <audio ref={audioRef} src={`${import.meta.env.BASE_URL}audio/vinayaka.m4a`} loop preload="auto" onPlay={() => setMusicOn(true)} onPause={() => setMusicOn(false)} />
       {opened && (
         <div className="page-floral" aria-hidden="true">
           <Petals />
@@ -36,7 +42,7 @@ export default function App() {
         </div>
       )}
       {!opened && (
-        <Envelope bride={wedding.couple.bride} groom={wedding.couple.groom} date={wedding.wedding.displayDate} onOpened={handleOpened} />
+        <Envelope bride={wedding.couple.bride} groom={wedding.couple.groom} date={wedding.wedding.displayDate} onStart={playMusic} onOpened={handleOpened} />
       )}
 
       <header className="site-header">
@@ -50,7 +56,7 @@ export default function App() {
           ))}
         </nav>
         <div className="header-actions">
-          <button className="icon-button" aria-label={musicOn ? "Turn music off" : "Turn music on"} onClick={() => setMusicOn(!musicOn)}>
+          <button className="icon-button" aria-label={musicOn ? "Turn music off" : "Turn music on"} onClick={toggleMusic}>
             {musicOn ? <VolumeX size={18} /> : <Music2 size={18} />}
           </button>
           <button className="icon-button menu-toggle" aria-label="Toggle menu" onClick={() => setMenuOpen(!menuOpen)}>
@@ -173,13 +179,6 @@ export default function App() {
         <div className="footer__rule" />
         <small>Made with love · A celebration of togetherness</small>
       </footer>
-
-      {musicOn && (
-        <div className="music-hint" role="status">
-          Music is not connected yet. Add your licensed audio file in a future iteration.
-          <button onClick={() => setMusicOn(false)} aria-label="Dismiss music message"><X size={14} /></button>
-        </div>
-      )}
     </main>
   );
 }
