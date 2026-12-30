@@ -3,6 +3,8 @@ export type WeddingEvent = {
   subtitle: string;
   date: string;
   time: string;
+  start: string;
+  durationHours: number;
   venue: string;
   address: string;
   dressCode?: string;
@@ -51,6 +53,8 @@ export const weddingConfig = {
       description: "Join us for dinner on Friday evening, and stay for the muhurtham at 1:52 AM that night.",
       date: "Fri 12 – Sat 13 February 2027",
       time: "Dinner 8:00 PM (12th) · Muhurtham 1:52 AM (13th)",
+      start: "2027-02-12T19:00:00+05:30",
+      durationHours: 8,
       venue: "SVR Convention Hall",
       address: "Guntur, Andhra Pradesh, India",
       dressCode: "Traditional",
@@ -65,6 +69,8 @@ export const weddingConfig = {
       venue: "G.K Grand Azit Singh nagar",
       address: "Vijaywada, Andhra Pradesh",
       dressCode: "Festive",
+      start: "2027-02-14T11:30:00+05:30",
+      durationHours: 4,
       mapUrl: "https://maps.app.goo.gl/KgBr8Wt13FrxdQ9H8",
     },
   ] satisfies WeddingEvent[],
