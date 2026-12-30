@@ -8,6 +8,7 @@ import { Gopuram, Kolam, Lamp, Thoranam } from "./components/Ornaments";
 import { Flower, Petals, Vinayaka } from "./components/Floral";
 import Events from "./components/Events";
 import { useReveal } from "./hooks/useReveal";
+import { photos } from "./data/photos";
 import "./styles/ornaments.css";
 
 export default function App() {
@@ -105,7 +106,7 @@ export default function App() {
 
       <section className="story section-pad" id="story">
         <div className="story__photo" data-reveal>
-          <img src={wedding.gallery[0]} alt="Wedding celebration" />
+          <img src={photos[0]} alt="Wedding celebration" />
           <span className="photo-caption">A beautiful journey begins</span>
         </div>
         <div className="story__copy" data-reveal>
@@ -139,7 +140,7 @@ export default function App() {
       <section className="gallery section-pad" id="gallery">
         <SectionHeading eyebrow="A glimpse of our joy" title="Moments to remember" />
         <div className="gallery-grid" data-reveal>
-          {wedding.gallery.map((image, index) => (
+          {photos.map((image, index) => (
             <img key={image} src={image} alt={`Wedding memory ${index + 1}`} loading="lazy" />
           ))}
         </div>

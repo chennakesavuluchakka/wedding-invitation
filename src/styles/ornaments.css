@@ -74,3 +74,8 @@
 .event-card__side{display:inline-block;padding:4px 12px;margin-bottom:12px;border-radius:20px;font-size:10px;background:#e9d7a8;color:#5a3b0c}
 .event-card--bride .event-card__side{background:#f4d3da;color:#7a1f36}
 .event-card--groom .event-card__side{background:#d3e4d8;color:#1f4a33}
+
+/* show whole photos, no cropped heads */
+.gallery .gallery-grid{display:block;columns:3;column-gap:14px}
+.gallery .gallery-grid img:nth-child(n){display:block;width:100%;height:auto;margin:0 0 14px!important;break-inside:avoid}
+@media (max-width:800px){.gallery .gallery-grid{columns:2;column-gap:10px}}
