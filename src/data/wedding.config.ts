@@ -140,9 +140,4 @@ export const weddingConfig = {
       mapUrl: "https://maps.app.goo.gl/KgBr8Wt13FrxdQ9H8",
     },
   ] satisfies WeddingEvent[],
-  gallery: [
-    "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=85",
-    "https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1000&q=85",
-    "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1000&q=85",
-  ],
 };

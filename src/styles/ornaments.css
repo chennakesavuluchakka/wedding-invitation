@@ -79,3 +79,20 @@
 .gallery .gallery-grid{display:block;columns:3;column-gap:14px}
 .gallery .gallery-grid img:nth-child(n){display:block;width:100%;height:auto;margin:0 0 14px!important;break-inside:avoid}
 @media (max-width:800px){.gallery .gallery-grid{columns:2;column-gap:10px}}
+
+.bless{position:fixed;bottom:16px;left:50%;translate:-50% 0;z-index:25;white-space:nowrap;padding:12px 20px;border:2px solid var(--gold);border-radius:30px;background:var(--maroon);color:#fff}
+.shower{position:fixed;inset:0;z-index:40;pointer-events:none;overflow:hidden}
+.shower span{position:absolute;top:-20px;animation:shower 2.4s ease-in forwards}
+.shower .rice{width:5px;height:12px;border-radius:50%;background:#e8b21a}
+.shower .petal{width:13px;height:17px;border-radius:80% 0;background:#d9607a}
+@keyframes shower{to{top:105%;rotate:600deg}}
+.gallery-grid img{cursor:zoom-in}
+.lightbox{width:100%;height:100%;max-width:100%;max-height:100%;margin:0;padding:0;border:0;background:#170609f2}
+.lightbox[open]{display:grid;place-items:center}
+.lightbox img{max-width:94vw;max-height:86vh}
+.lightbox button{position:absolute;width:44px;height:44px;border:0;border-radius:50%;background:#fff2;color:#fff;font-size:24px}
+.lightbox__close{top:14px;right:14px}.lightbox__prev{left:8px;top:calc(50% - 22px)}.lightbox__next{right:8px;top:calc(50% - 22px)}
+.calendar-button{display:block;margin-top:16px;padding:8px 14px;border:1px solid var(--gold);border-radius:20px;background:none;color:var(--maroon);font-size:11px}
+.lang-button{border:1px solid var(--gold);border-radius:20px;background:none;color:var(--maroon);padding:4px 10px;font-size:12px}
+.envelope-screen .lang-button{position:absolute;top:16px;right:16px;color:#f5dfa6}
+@media (prefers-reduced-motion:reduce){.shower{display:none}}
