@@ -54,6 +54,10 @@ const te: Record<string, string> = {
   "Love": "ప్రేమ",
   "Trust": "నమ్మకం",
   "Togetherness": "అన్యోన్యత",
+  "Groom’s Reception": "వరుడి రిసెప్షన్",
+  "Dinner": "విందు",
+  "Muhurtham": "ముహూర్తం",
+  "Blessings": "ఆశీర్వాదం",
 };
 
 export type T = (text: string) => string;

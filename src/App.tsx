@@ -9,6 +9,7 @@ import { Flower, Petals, Vinayaka } from "./components/Floral";
 import Events from "./components/Events";
 import RingsCenterpiece from "./components/RingsCenterpiece";
 import { Bless, Lightbox } from "./components/Extras";
+import PhotoGrid from "./components/PhotoGrid";
 import { useReveal } from "./hooks/useReveal";
 import { coupleSmiling, photos } from "./data/photos";
 import { translator, type Lang } from "./data/i18n";
@@ -150,11 +151,7 @@ export default function App() {
 
       <section className="gallery section-pad" id="gallery">
         <SectionHeading eyebrow={t("A glimpse of our joy")} title={t("Moments to remember")} />
-        <div className="gallery-grid" data-reveal>
-          {photos.map((image, index) => (
-            <img key={image} src={image} role="button" tabIndex={0} onClick={() => setPhoto(index)} onKeyDown={(e) => e.key === "Enter" && setPhoto(index)} alt={`Wedding memory ${index + 1}`} loading="lazy" />
-          ))}
-        </div>
+        <PhotoGrid photos={photos} onOpen={setPhoto} />
       </section>
 
       <section className="rsvp section-pad">
