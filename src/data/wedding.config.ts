@@ -3,6 +3,7 @@ export type WeddingEvent = {
   subtitle: string;
   date: string;
   time: string;
+  schedule: string[];
   start: string;
   durationHours: number;
   venue: string;
@@ -53,7 +54,8 @@ export const weddingConfig = {
       description: "Join us for dinner on Friday evening, and stay for the muhurtham at 1:52 AM that night.",
       date: "Fri 12 – Sat 13 February 2027",
       time: "Dinner 8:00 PM (12th) · Muhurtham 1:52 AM (13th)",
-      start: "2027-02-12T19:00:00+05:30",
+      schedule: ["Dinner: Feb 12th, 8:00 PM", "Muhurtham: Feb 13th, 1:52 AM"],
+      start: "2027-02-12T20:00:00+05:30",
       durationHours: 8,
       venue: "SVR Convention Hall",
       address: "Guntur, Andhra Pradesh, India",
@@ -72,6 +74,7 @@ export const weddingConfig = {
       start: "2027-02-14T11:30:00+05:30",
       durationHours: 4,
       mapUrl: "https://maps.app.goo.gl/KgBr8Wt13FrxdQ9H8",
+      schedule: ["Blessings: Feb 14th, 11:30 AM", "Lunch: Feb 14th, 1:00 PM"],
     },
   ] satisfies WeddingEvent[],
 };

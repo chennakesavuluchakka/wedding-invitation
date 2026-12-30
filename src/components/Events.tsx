@@ -4,7 +4,7 @@ import SectionHeading from "./SectionHeading";
 import { addToCalendar } from "./Extras";
 import type { T } from "../data/i18n";
 
-type WeddingEvent = (typeof wedding.events)[number] & { start?: string; durationHours?: number };
+type WeddingEvent = (typeof wedding.events)[number] & { start?: string; durationHours?: number; schedule?: string[] };
 
 const css = `
 .events .event-grid{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:36px;max-width:900px;margin:0 auto}
@@ -39,7 +39,7 @@ export default function Events({ t }: { t: T }) {
             <div className="event-moments">
               {moments.map(({ Icon, label }) => <span key={label}><Icon size={24} aria-hidden="true" />{t(label)}</span>)}
             </div>
-            <div className="event-detail"><CalendarDays size={16} /><span>{event.date} · {event.time}</span></div>
+            <div className="event-detail"><CalendarDays size={16} /><span>{event.schedule ? event.schedule.map((line) => <span key={line} style={{ display: "block" }}>{t(line)}</span>) : `${event.date} · ${event.time}`}</span></div>
             <div className="event-detail"><MapPin size={16} /><span>{t(event.venue)}</span></div>
             {event.dressCode && <p className="dress-code">{t("Attire")}: {t(event.dressCode)}</p>}
             <a className="text-link" href={event.mapUrl} target="_blank" rel="noreferrer">{t("View location ↗")}</a>
