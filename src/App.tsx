@@ -34,7 +34,7 @@ export default function App() {
 
   return (
     <main>
-      <audio ref={audioRef} src={`${import.meta.env.BASE_URL}audio/vinayaka.m4a`} loop preload="auto" onPlay={() => setMusicOn(true)} onPause={() => setMusicOn(false)} />
+      <audio ref={audioRef} src={`${import.meta.env.BASE_URL}audio/Manasaa.mp3.mpeg`} loop preload="auto" onPlay={() => setMusicOn(true)} onPause={() => setMusicOn(false)} />
       {opened && (
         <div className="page-floral" aria-hidden="true">
           <Petals />
