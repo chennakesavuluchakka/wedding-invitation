@@ -47,7 +47,13 @@ const te: Record<string, string> = {
   "Reception": "రిసెప్షన్",
   "Wedding": "వివాహం",
   "Sangeet": "సంగీత్",
+  "Our promise": "మా వాగ్దానం",
+  "Two rings, one promise": "రెండు ఉంగరాలు, ఒకే వాగ్దానం",
   "Together, forever": "ఎప్పటికీ కలిసి",
+  "A ring has no beginning and no end. With these, we promise to stand by each other through every season of life.": "ఉంగరానికి మొదలు, ముగింపు ఉండవు. ఈ ఉంగరాల సాక్షిగా, జీవితంలోని ప్రతి దశలో ఒకరికొకరం తోడుగా ఉంటామని మాట ఇస్తున్నాం.",
+  "Love": "ప్రేమ",
+  "Trust": "నమ్మకం",
+  "Togetherness": "అన్యోన్యత",
 };
 
 export type T = (text: string) => string;

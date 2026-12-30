@@ -5,6 +5,6 @@ import portrait from "../assets/gallery/portrait.jpg";
 import family1 from "../assets/gallery/family-1.jpg";
 import family2 from "../assets/gallery/family-2.jpg";
 
-export const photos = [holdinghands, walking, portrait, family1, family2];
+export const photos = [holdinghands, family2, portrait, family1, walking];
 
 export const coupleSmiling = couplesmiling;

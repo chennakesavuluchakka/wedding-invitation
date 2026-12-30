@@ -126,7 +126,7 @@ export default function App() {
         </div>
       </section>
 
-      <RingsCenterpiece caption={t("Together, forever")} />
+      <RingsCenterpiece t={t} />
 
       <section className="countdown-section section-pad">
         <SectionHeading eyebrow={t("The days are drawing near")} title={t("Until we say forever")} />
