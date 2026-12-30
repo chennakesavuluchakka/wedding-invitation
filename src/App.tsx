@@ -7,9 +7,10 @@ import Envelope from "./components/Envelope";
 import { Gopuram, Kolam, Lamp, Thoranam } from "./components/Ornaments";
 import { Flower, Petals, Vinayaka } from "./components/Floral";
 import Events from "./components/Events";
+import RingsCenterpiece from "./components/RingsCenterpiece";
+import { Bless, Lightbox } from "./components/Extras";
 import { useReveal } from "./hooks/useReveal";
 import { coupleSmiling, photos } from "./data/photos";
-import { Bless, Lightbox } from "./components/Extras";
 import { translator, type Lang } from "./data/i18n";
 import "./styles/ornaments.css";
 
@@ -65,7 +66,7 @@ export default function App() {
           ))}
         </nav>
         <div className="header-actions">
-          <button className="lang-button" onClick={toggleLang}>{lang === "en" ? "తెలుగు" : "EN"}</button>
+          <button className="lang-button" onClick={toggleLang}>{lang === "en" ? "తెలుగు" : "English"}</button>
           <button className="icon-button" aria-label={musicOn ? "Turn music off" : "Turn music on"} onClick={toggleMusic}>
             {musicOn ? <VolumeX size={18} /> : <Music2 size={18} />}
           </button>
@@ -124,6 +125,8 @@ export default function App() {
           <div className="signature">{wedding.couple.bride} & {wedding.couple.groom}</div>
         </div>
       </section>
+
+      <RingsCenterpiece caption={t("Together, forever")} />
 
       <section className="countdown-section section-pad">
         <SectionHeading eyebrow={t("The days are drawing near")} title={t("Until we say forever")} />
