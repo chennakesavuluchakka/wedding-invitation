@@ -7,4 +7,6 @@ import family1 from "../assets/gallery/family-1.jpg";
 import family2 from "../assets/gallery/family-2.jpg";
 import together from "../assets/gallery/together.jpg";
 
-export const photos = [couplesmiling, holdinghands, rings, walking, portrait, family1, family2, together];
+export const photos = [holdinghands, rings, walking, portrait, family1, family2, together];
+
+export const coupleSmiling = couplesmiling;

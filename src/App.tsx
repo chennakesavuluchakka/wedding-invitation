@@ -8,7 +8,7 @@ import { Gopuram, Kolam, Lamp, Thoranam } from "./components/Ornaments";
 import { Flower, Petals, Vinayaka } from "./components/Floral";
 import Events from "./components/Events";
 import { useReveal } from "./hooks/useReveal";
-import { photos } from "./data/photos";
+import { coupleSmiling, photos } from "./data/photos";
 import { Bless, Lightbox } from "./components/Extras";
 import { translator, type Lang } from "./data/i18n";
 import "./styles/ornaments.css";
@@ -42,7 +42,7 @@ export default function App() {
 
   return (
     <main>
-      <audio ref={audioRef} src={`${import.meta.env.BASE_URL}audio/Manasaa.mp3.mpeg`} loop preload="auto" onPlay={() => setMusicOn(true)} onPause={() => setMusicOn(false)} />
+      <audio ref={audioRef} src={`${import.meta.env.BASE_URL}audio/Manasaa.mp3`} loop preload="auto" onPlay={() => setMusicOn(true)} onPause={() => setMusicOn(false)} />
       {opened && (
         <div className="page-floral" aria-hidden="true">
           <Petals />
@@ -114,7 +114,7 @@ export default function App() {
 
       <section className="story section-pad" id="story">
         <div className="story__photo" data-reveal>
-          <img src={photos[0]} alt="Wedding celebration" />
+          <img src={coupleSmiling} alt="Couple smiling" />
           <span className="photo-caption">{t("A beautiful journey begins")}</span>
         </div>
         <div className="story__copy" data-reveal>
